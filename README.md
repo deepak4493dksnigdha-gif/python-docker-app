@@ -16,3 +16,9 @@ docker build -t python-hello-app:v1 .
 Run the container:
 
 docker run --name python-container python-hello-app:v1
+
+## Features
+- Simple Python application
+- Docker containerization
+- Version control using Git
+- Source code hosted on GitHub
